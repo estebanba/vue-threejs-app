@@ -2,7 +2,7 @@
 import { TresCanvas } from '@tresjs/core'
 import { OrbitControls, GLTFModel } from '@tresjs/cientos'
 
-// Model from Poimandres Market 
+// Models from Poimandres Market https://market.pmnd.rs/models/categories/architecture
 const modelsUrl = [
   'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-3/model.gltf',
   'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-18/model.gltf',

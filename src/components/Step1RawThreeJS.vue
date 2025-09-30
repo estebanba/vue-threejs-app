@@ -2,7 +2,7 @@
 import { onMounted, onUnmounted, ref } from 'vue'
 import * as THREE from 'three'
 
-// Template ref for our container
+// Template ref for the container
 const sceneContainer = ref<HTMLElement>()
 
 let animationId: number
@@ -20,7 +20,7 @@ onMounted(() => {
   renderer.setSize(container.clientWidth, container.clientHeight)
   container.appendChild(renderer.domElement)
   
-  // Cube
+  // Geometry, Material, Mesh
   const geometry = new THREE.BoxGeometry()
   const material = new THREE.MeshBasicMaterial({ color: 0x00ff00 })
   const cube = new THREE.Mesh(geometry, material)

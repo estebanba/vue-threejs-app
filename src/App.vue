@@ -22,6 +22,7 @@ const steps = [
     description: 'Load and display external 3D models (gltf/glb)' 
   },
   
+  
   // We'll add more here
 ]
 
@@ -61,6 +62,7 @@ const showStep = (stepId: string) => {
           <div style="padding: 20px;">Loading model...</div>
         </template>
       </Suspense>
+     
       
     </main>
 

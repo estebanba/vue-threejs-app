@@ -3,15 +3,25 @@ import { TresCanvas } from '@tresjs/core'
 import { OrbitControls, GLTFModel } from '@tresjs/cientos'
 
 // Models from Poimandres Market https://market.pmnd.rs/models/categories/architecture
-const modelsUrl = [
-  'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-3/model.gltf',
-  'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-18/model.gltf',
-  'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-4/model.gltf',
-  'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-5/model.gltf',
-  'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-6/model.gltf',
-  'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-7/model.gltf',
-  'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house1/model.gltf'
-]
+// const modelsUrl = [
+//   'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-3/model.gltf',
+//   'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-18/model.gltf',
+//   'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-4/model.gltf',
+//   'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-5/model.gltf',
+//   'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-6/model.gltf',
+//   'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-7/model.gltf',
+//   'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house1/model.gltf'
+// ]
+
+const models = [
+  { url: 'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-3/model.gltf', position: [0, 0, 0] },
+  { url: 'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-18/model.gltf', position: [2, 0, 0] },
+  { url: 'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-4/model.gltf', position: [0, 0, 0] },
+  { url: 'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-5/model.gltf', position: [0, 0, 0] },
+  { url: 'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-6/model.gltf', position: [0, 0, 0] },
+  { url: 'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house-7/model.gltf', position: [0, 0, 0] },
+  { url: 'https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/house1/model.gltf', position: [0, 0, 0] }
+];
 
 console.log('Step 4: GLTF file loading')
 </script>
@@ -38,10 +48,10 @@ console.log('Step 4: GLTF file loading')
       <!-- Use GLTFModel component with scaling and positioning -->
        
         <GLTFModel
-          v-for="(modelUrl, index) in modelsUrl"
-          :path="modelUrl" 
+          v-for="({url, position}, index) in models"
+          :path="url" 
           :scale="1"
-          :position="[-5 + index * 2, 0, 0]"
+          :position="position"
           :draco="true"
         />
        
